@@ -21,6 +21,8 @@ PhD Student in Mathematics at Sorbonne Université / IMJ-PRG
 
 hakavuori@imj-prg.fr
 
+[github.com/hakav](https://github.com/hakav)
+
 ---
 
 ## About
